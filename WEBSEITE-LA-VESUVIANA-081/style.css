@@ -506,7 +506,8 @@ body {
 
 .zeiten-container {
   display: flex;
-  gap: 40px;
+  flex-direction: row;
+  gap: 30px;
   align-items: flex-start;
   justify-content: space-between;
 }
@@ -517,9 +518,7 @@ body {
 .sommerzeit,
 .winterzeit {
   flex: 1;
-
   min-width: 0;
-
   text-align: left;
 }
 
@@ -536,11 +535,16 @@ body {
 
 /* Öffnungszeiten */
 
-.sommerzeit p,
-.winterzeit p {
+.sommerzeit .opening-hours,
+.winterzeit .opening-hours {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 20px;
+  row-gap: 4px;
   text-align: left;
   line-height: 1.8;
   font-size: 14px;
+  align-items: start;
 }
 
 .contact-card3 h5 {
@@ -549,7 +553,6 @@ body {
   margin-top: 20px;
   text-align: center;
 }
-
 
 /* GOOGLE MAPS */
 
@@ -1152,14 +1155,14 @@ body {
   }
 
   .zeiten-container {
-    flex-direction: column;
-
-    gap: 25px;
+    flex-direction: row;
+    gap: 15px;
   }
 
   .sommerzeit,
   .winterzeit {
-    width: 100%;
+    flex: 1;
+    min-width: 0;
   }
 
   .contact-card1 h3,

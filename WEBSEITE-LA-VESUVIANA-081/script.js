@@ -258,25 +258,51 @@ const translations = {
       "Sommerzeit vom 01.06.-31.08",
 
     summerSchedule:
-      "Montag 10:00 – 22:00 Uhr<br>" +
-      "Dienstag 10:00 – 22:00 Uhr<br>" +
-      "Mittwoch 10:00 – 22:00 Uhr<br>" +
-      "Donnerstag 10:00 – 22:00 Uhr<br>" +
-      "Freitag 10:00 – 22:00 Uhr<br>" +
-      "Samstag Geschlossen<br>" +
-      "Sonntag 10:00 – 22:00 Uhr",
+      "<span>Montag</span>" +
+      "<span>10:00 – 22:00 Uhr</span>" +
+
+      "<span>Dienstag</span>" +
+      "<span>10:00 – 22:00 Uhr</span>" +
+
+      "<span>Mittwoch</span>" +
+      "<span>10:00 – 22:00 Uhr</span>" +
+
+      "<span>Donnerstag</span>" +
+      "<span>10:00 – 22:00 Uhr</span>" +
+
+      "<span>Freitag</span>" +
+      "<span>10:00 – 22:00 Uhr</span>" +
+
+      "<span>Samstag</span>" +
+      "<span>Geschlossen</span>" +
+
+      "<span>Sonntag</span>" +
+      "<span>10:00 – 22:00 Uhr</span>",
 
     winterHours:
       "Winterzeit vom 01.09.-31.05",
 
     winterSchedule:
-      "Montag 11:00 – 22:00 Uhr<br>" +
-      "Dienstag Geschlossen<br>" +
-      "Mittwoch 11:00 – 22:00 Uhr<br>" +
-      "Donnerstag 11:00 – 22:00 Uhr<br>" +
-      "Freitag 11:00 – 22:00 Uhr<br>" +
-      "Samstag 11:00 – 22:00 Uhr<br>" +
-      "Sonntag 11:00 – 22:00 Uhr",
+      "<span>Montag</span>" +
+      "<span>11:00 – 14:30 Uhr<br>17:00 – 22:00 Uhr</span>" +
+
+      "<span>Dienstag</span>" +
+      "<span>Geschlossen</span>" +
+
+      "<span>Mittwoch</span>" +
+      "<span>11:00 – 14:30 Uhr<br>17:00 – 22:00 Uhr</span>" +
+
+      "<span>Donnerstag</span>" +
+      "<span>11:00 – 14:30 Uhr<br>17:00 – 22:00 Uhr</span>" +
+
+      "<span>Freitag</span>" +
+      "<span>11:00 – 14:30 Uhr<br>17:00 – 22:00 Uhr</span>" +
+
+      "<span>Samstag</span>" +
+      "<span>16:30 – 22:00 Uhr</span>" +
+
+      "<span>Sonntag</span>" +
+      "<span>15:30 – 22:00 Uhr</span>",
 
     kitchenUntil:
       "Küche bis 21:30 Uhr",
@@ -482,25 +508,51 @@ const translations = {
       "Summer hours from 01 June to 31 August",
 
     summerSchedule:
-      "Monday 10:00 – 22:00<br>" +
-      "Tuesday 10:00 – 22:00<br>" +
-      "Wednesday 10:00 – 22:00<br>" +
-      "Thursday 10:00 – 22:00<br>" +
-      "Friday 10:00 – 22:00<br>" +
-      "Saturday Closed<br>" +
-      "Sunday 10:00 – 22:00",
+  "<span>Monday</span>" +
+  "<span>10:00 – 22:00</span>" +
+
+  "<span>Tuesday</span>" +
+  "<span>10:00 – 22:00</span>" +
+
+  "<span>Wednesday</span>" +
+  "<span>10:00 – 22:00</span>" +
+
+  "<span>Thursday</span>" +
+  "<span>10:00 – 22:00</span>" +
+
+  "<span>Friday</span>" +
+  "<span>10:00 – 22:00</span>" +
+
+  "<span>Saturday</span>" +
+  "<span>Closed</span>" +
+
+  "<span>Sunday</span>" +
+  "<span>10:00 – 22:00</span>",
 
     winterHours:
       "Winter hours from 01 September to 31 May",
 
     winterSchedule:
-      "Monday 11:00 – 22:00<br>" +
-      "Tuesday Closed<br>" +
-      "Wednesday 11:00 – 22:00<br>" +
-      "Thursday 11:00 – 22:00<br>" +
-      "Friday 11:00 – 22:00<br>" +
-      "Saturday 11:00 – 22:00<br>" +
-      "Sunday 11:00 – 22:00",
+      "<span>Monday</span>" +
+      "<span>11:00 – 14:30<br>17:00 – 22:00</span>" +
+
+      "<span>Tuesday</span>" +
+      "<span>Closed</span>" +
+
+      "<span>Wednesday</span>" +
+      "<span>11:00 – 14:30<br>17:00 – 22:00</span>" +
+
+      "<span>Thursday</span>" +
+      "<span>11:00 – 14:30<br>17:00 – 22:00</span>" +
+
+      "<span>Friday</span>" +
+      "<span>11:00 – 14:30<br>17:00 – 22:00</span>" +
+
+      "<span>Saturday</span>" +
+      "<span>16:30 – 22:00</span>" +
+
+      "<span>Sunday</span>" +
+      "<span>15:30 – 22:00</span>",
 
     kitchenUntil:
       "Kitchen open until 21:30",
@@ -609,14 +661,3 @@ const savedLanguage =
   localStorage.getItem("language") || "de";
 
 changeLanguage(savedLanguage);
-
-// HALLOWEEN FLYER POPUP
-
-const flyerPopup = document.getElementById("flyerPopup");
-const closeFlyer = document.getElementById("closeFlyer");
-
-if (flyerPopup && closeFlyer) {
-    closeFlyer.addEventListener("click", function () {
-        flyerPopup.style.display = "none";
-    });
-}
